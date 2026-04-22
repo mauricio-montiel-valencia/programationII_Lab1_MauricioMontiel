@@ -1,0 +1,9 @@
+com\app\inventario\model\Categoria.class
+com\app\inventario\service\BackupService.class
+com\app\inventario\controller\BackupController.class
+com\app\inventario\controller\ProductoController.class
+com\app\inventario\model\Producto.class
+com\app\inventario\repository\CategoriaRepository.class
+com\app\inventario\InventarioApplication.class
+com\app\inventario\repository\ProductoRepository.class
+com\app\inventario\dto\ProductoBackupDTO.class
